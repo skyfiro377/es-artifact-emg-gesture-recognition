@@ -1,0 +1,13 @@
+# Python dependencies (pip). Install torch/torchvision from https://pytorch.org for your CUDA version.
+torch>=2.0
+numpy>=1.23
+scipy>=1.10
+scikit-learn>=1.2
+pandas>=2.0
+matplotlib>=3.7
+seaborn>=0.12
+PyYAML>=6.0
+yacs>=0.1.8
+tqdm>=4.65
+tensorboardX>=2.6
+PyWavelets>=1.4
